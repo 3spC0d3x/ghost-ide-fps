@@ -1,0 +1,57 @@
+<h1 align="center">GHOST IDE</h1>
+
+<p align="center">
+  <img alt="author" src="https://img.shields.io/badge/BY-3spC0d3x-f5e642?style=for-the-badge&labelColor=0a0c12">
+  <a href="https://3spc0d3x.github.io/ghost-ide-fps/"><img alt="play" src="https://img.shields.io/badge/PLAY-IN%20YOUR%20BROWSER-ff405c?style=for-the-badge&labelColor=0a0c12"></a>
+  <img alt="stack" src="https://img.shields.io/badge/THREE.JS-REACT%20%C2%B7%20TYPESCRIPT-55f6ff?style=for-the-badge&labelColor=0a0c12">
+  <img alt="license" src="https://img.shields.io/badge/LICENSE-ALL%20RIGHTS%20RESERVED-ff405c?style=for-the-badge&labelColor=0a0c12">
+</p>
+
+<p align="center"><b>English</b> · <a href="#español">Español</a></p>
+
+<p align="center"><code>// TACTICAL FPS IN THE BROWSER · NO INSTALL · NO ACCOUNT //</code></p>
+
+<p align="center"><a href="https://3spc0d3x.github.io/ghost-ide-fps/"><b>▶ PLAY NOW: 3spc0d3x.github.io/ghost-ide-fps</b></a></p>
+
+<p align="center">
+  <img src="assets/menu.png" alt="GHOST IDE main menu" width="820"><br>
+  <img src="assets/juego.png" alt="Shooting range with the AK-47" width="820"><br>
+  <img src="assets/personajes.png" alt="Character select" width="820">
+</p>
+
+## What it is
+
+A tactical first-person shooter that runs in any modern desktop browser (WebGL2), made from scratch
+with Three.js, React and TypeScript. Original characters, maps, skins and camos.
+
+- **CAMPO DE PRUEBAS** (shooting range): pick a character and try weapons, skins and abilities against bots at 10–50 m.
+- **ESCARAMUZA** (skirmish): 4 maps and 3 difficulties, bots that walk, peek and shoot back. Infinite ammo and best score.
+- **PISTA DE MOVIMIENTO** (movement yard): jumps, stairs, counter-strafing and ability movement.
+- **COLECCIÓN** (collection): weapons, knives, skins and camos in 3D.
+- 4 characters with an ability on **E**: RÁFAGA (dash), ALTAIR (updraft), ECO (wall-reveal pulse), NIEBLA (smoke).
+- Wallbangs, collaterals, recoil and spread, sniper scopes, crosshair codes, rebindable keys.
+
+**Controls:** `WASD` move · `Space` jump · `Ctrl` crouch · `E` ability · right click aim · `R` reload · `B` weapons · `Y` inspect · `Esc` pause.
+The interface is in Spanish. Multiplayer is not available in this web version.
+
+This web build uses the game's own synthesized sounds and its own hand models.
+
+---
+
+<a id="español"></a>
+## Español
+
+Shooter táctico en primera persona que funciona en el navegador (WebGL2), hecho desde cero con
+Three.js, React y TypeScript. Personajes, mapas, skins y camuflajes propios.
+
+**[▶ JUGAR: 3spc0d3x.github.io/ghost-ide-fps](https://3spc0d3x.github.io/ghost-ide-fps/)**
+
+- **Campo de pruebas**, **Escaramuza**, **Pista de movimiento** y **Colección**.
+- 4 personajes con habilidad en la **E**: RÁFAGA, ALTAIR, ECO y NIEBLA.
+- Balas que atraviesan muros, colaterales, retroceso, miras telescópicas, códigos de mira y teclas configurables.
+
+El modo multijugador no está en esta versión web.
+
+---
+
+<p align="center"><code>© 2026 3spC0d3x · ALL RIGHTS RESERVED · see <a href="LICENSE">LICENSE</a></code></p>
