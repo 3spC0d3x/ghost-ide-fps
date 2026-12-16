@@ -34,7 +34,7 @@ with Three.js, React and TypeScript. Original characters, maps, skins and camos.
 **Controls:** `WASD` move · `Space` jump · `Ctrl` crouch · `E` ability · right click aim · `R` reload · `B` weapons · `Y` inspect · `Esc` pause.
 The interface is in Spanish. Multiplayer is not available in this web version.
 
-This web build uses the game's own synthesized sounds and its own hand models.
+Shot sounds are my own recordings. This web build uses the game's own hand models.
 
 ---
 
