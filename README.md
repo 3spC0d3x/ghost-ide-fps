@@ -24,6 +24,7 @@
 A tactical first-person shooter that runs in any modern desktop browser (WebGL2), made from scratch
 with Three.js, React and TypeScript. Original characters, maps, skins and camos.
 
+- **PARTIDA CON AMIGOS** (play with friends): endless deathmatch for up to 10 players. Create a room, share the 6-letter code or the invite link, and fight. Direct browser-to-browser connection (WebRTC), no server and no account.
 - **CAMPO DE PRUEBAS** (shooting range): pick a character and try weapons, skins and abilities against bots at 10–50 m.
 - **ESCARAMUZA** (skirmish): 4 maps and 3 difficulties, bots that walk, peek and shoot back. Infinite ammo and best score.
 - **PISTA DE MOVIMIENTO** (movement yard): jumps, stairs, counter-strafing and ability movement.
@@ -32,7 +33,9 @@ with Three.js, React and TypeScript. Original characters, maps, skins and camos.
 - Wallbangs, collaterals, recoil and spread, sniper scopes, crosshair codes, rebindable keys.
 
 **Controls:** `WASD` move · `Space` jump · `Ctrl` crouch · `E` ability · right click aim · `R` reload · `B` weapons · `Y` inspect · `Esc` pause.
-The interface is in Spanish. Multiplayer is not available in this web version.
+`Tab` scoreboard. The interface is in Spanish.
+
+Multiplayer notes: the player who creates the room hosts it, so the room closes if they leave. Very strict networks (some school or office Wi-Fi) can block direct connections.
 
 Shot sounds are my own recordings. This web build uses the game's own hand models.
 
@@ -46,11 +49,12 @@ Three.js, React y TypeScript. Personajes, mapas, skins y camuflajes propios.
 
 **[▶ JUGAR: 3spc0d3x.github.io/ghost-ide-fps](https://3spc0d3x.github.io/ghost-ide-fps/)**
 
+- **Partida con amigos**: deathmatch infinito hasta 10 jugadores. Crea una sala, pasa el código de 6 letras o el enlace, y a jugar. Conexión directa entre navegadores, sin servidor ni cuenta.
 - **Campo de pruebas**, **Escaramuza**, **Pista de movimiento** y **Colección**.
 - 4 personajes con habilidad en la **E**: RÁFAGA, ALTAIR, ECO y NIEBLA.
 - Balas que atraviesan muros, colaterales, retroceso, miras telescópicas, códigos de mira y teclas configurables.
 
-El modo multijugador no está en esta versión web.
+Quien crea la sala es el anfitrión: si se va, la sala se cierra. Algunas redes muy cerradas (wifi de clase u oficina) pueden bloquear la conexión.
 
 ---
 
