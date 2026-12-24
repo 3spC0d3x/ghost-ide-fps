@@ -1,10 +1,15 @@
-<h1 align="center">GHOST IDE</h1>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/banner-movil.svg">
+    <img src="assets/banner.svg" alt="GHOST IDE, tactical FPS in the browser" width="100%">
+  </picture>
+</p>
 
 <p align="center">
-  <img alt="author" src="https://img.shields.io/badge/BY-3spC0d3x-f5e642?style=for-the-badge&labelColor=0a0c12">
-  <a href="https://3spc0d3x.github.io/ghost-ide-fps/"><img alt="play" src="https://img.shields.io/badge/PLAY-IN%20YOUR%20BROWSER-ff405c?style=for-the-badge&labelColor=0a0c12"></a>
-  <img alt="stack" src="https://img.shields.io/badge/THREE.JS-REACT%20%C2%B7%20TYPESCRIPT-55f6ff?style=for-the-badge&labelColor=0a0c12">
-  <img alt="license" src="https://img.shields.io/badge/LICENSE-ALL%20RIGHTS%20RESERVED-ff405c?style=for-the-badge&labelColor=0a0c12">
+  <img alt="author" src="https://img.shields.io/badge/BY-3spC0d3x-ffffff?style=for-the-badge&labelColor=000000">
+  <a href="https://3spc0d3x.github.io/ghost-ide-fps/"><img alt="play" src="https://img.shields.io/badge/PLAY-IN%20YOUR%20BROWSER-ffffff?style=for-the-badge&labelColor=000000"></a>
+  <img alt="stack" src="https://img.shields.io/badge/THREE.JS-REACT%20%C2%B7%20TYPESCRIPT-2b2b2b?style=for-the-badge&labelColor=000000">
+  <img alt="license" src="https://img.shields.io/badge/LICENSE-ALL%20RIGHTS%20RESERVED-2b2b2b?style=for-the-badge&labelColor=000000">
 </p>
 
 <p align="center"><b>English</b> · <a href="#español">Español</a></p>
